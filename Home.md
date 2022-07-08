@@ -3,4 +3,4 @@
 Hola Mundo!
 
 ### Para mayor información 
-[Escribame aquí](https://github.com/JADM98/avengers-curso/wiki/Contact)
+[Escribame aquí](Contact)
